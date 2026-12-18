@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.claude/settings.local.json
+.env
+evidence/*
+!evidence/README.md
+!evidence/RESULTS_TEMPLATE.md

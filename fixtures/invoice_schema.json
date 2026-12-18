@@ -1,0 +1,12 @@
+{
+  "type":"object",
+  "properties":{
+    "order_id":{"type":"string"},
+    "item":{"type":"string"},
+    "freight":{"type":"string"},
+    "stated_total":{"type":"string"},
+    "dispatch_date":{"type":["string","null"]}
+  },
+  "required":["order_id","item","freight","stated_total","dispatch_date"],
+  "additionalProperties":false
+}

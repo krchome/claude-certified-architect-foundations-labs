@@ -1,0 +1,5 @@
+{
+  "P1042": {"customer_id":"C-17","delivery":"missing","replacement_eligible":true,"source":"carrier-event:EV-51"},
+  "P1043": {"customer_id":"C-18","delivery":"in_transit","replacement_eligible":false,"source":"carrier-event:EV-52"},
+  "P1044": {"customer_id":"C-17","delivery":"delivered","replacement_eligible":false,"source":"carrier-event:EV-53"}
+}

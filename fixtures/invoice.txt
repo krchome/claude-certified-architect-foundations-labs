@@ -1,0 +1,5 @@
+ParcelDesk invoice P1042
+Item: 85.00 NZD
+Freight: 15.00 NZD
+Stated total: 100.00 NZD
+Dispatch date: not stated.
